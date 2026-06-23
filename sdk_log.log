@@ -1,0 +1,810 @@
+Begin Time:2026-06-22T14:05:48.123
+[2026-06-22T14:05:48.123 info Netsdk:91182 21576:12624 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-22T14:05:48.131 info Netsdk:91182 21576:12624 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000001F658780000
+
+[2026-06-22T14:05:48.131 info Netsdk:91182 21576:12624 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-22T14:05:50.453 info Netsdk:91182 21576:12624 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001F650D19B30, pstOutParam:000001F6512647B0.
+[2026-06-22T14:05:50.453 info Netsdk:91182 21576:12624 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-22T14:05:50.454 info Netsdk:91182 21576:12624 devprob.cpp:3815]login with localIP:
+[2026-06-22T14:05:50.462 info Netsdk:91182 21576:12624 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-22T14:05:50.462 info Netsdk:91182 21576:12624 TPTCPClient.cpp:553]Connect Client Port : 59759
+[2026-06-22T14:05:53.120 info Netsdk:91182 21576:12624 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000001F6542B7840.
+[2026-06-22T14:05:53.367 error Netsdk:91182 21576:3796 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-22T14:05:54.870 info Netsdk:91182 21576:12624 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000001F6542B7840. nChannelID:0. rType:0
+[2026-06-22T14:05:57.524 error Netsdk:91182 21576:12624 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-22T14:05:57.524 info Netsdk:91182 21576:12624 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-22T14:05:57.792 info Netsdk:91182 21576:12624 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-22T14:05:57.792 info Netsdk:91182 21576:12624 TPTCPClient.cpp:553]Connect Client Port : 59764
+[2026-06-22T14:05:57.792 info Netsdk:91182 21576:12624 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-22T14:05:57.792 info Netsdk:91182 21576:12624 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-22T14:05:57.803 info Netsdk:91182 21576:12624 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:1412220240
+[2026-06-22T14:05:57.804 info Netsdk:91182 21576:12624 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1412220240, bTrue=1.]
+[2026-06-22T14:05:57.816 info Netsdk:91182 21576:12624 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-22T14:06:01.631 info Netsdk:91182 21576:12624 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1412220240, bTrue=0.]
+[2026-06-22T14:06:01.663 info Netsdk:91182 21576:12624 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-22T14:06:01.665 info Netsdk:91182 21576:12624 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:1412220240.
+[2026-06-22T14:06:01.687 info Netsdk:91182 21576:12624 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-22T14:06:03.141 info Netsdk:91182 21576:12624 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000001F6542B7840.
+[2026-06-22T14:06:03.168 error Netsdk:91182 21576:12624 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-22T14:06:03.169 info Netsdk:91182 21576:12624 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T07:56:43.411
+[2026-06-23T07:56:43.411 info Netsdk:91182 7152:15552 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T07:56:43.415 info Netsdk:91182 7152:15552 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000012449320000
+
+[2026-06-23T07:56:43.417 info Netsdk:91182 7152:15552 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T07:56:46.336 info Netsdk:91182 7152:15552 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000012442D5B2D0, pstOutParam:0000012441C4AF10.
+[2026-06-23T07:56:46.336 info Netsdk:91182 7152:15552 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T07:56:46.337 info Netsdk:91182 7152:15552 devprob.cpp:3815]login with localIP:
+[2026-06-23T07:56:46.365 info Netsdk:91182 7152:15552 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T07:56:46.365 info Netsdk:91182 7152:15552 TPTCPClient.cpp:553]Connect Client Port : 60127
+[2026-06-23T07:56:47.737 error Netsdk:91182 7152:15552 DevConfig.cpp:2073]Protocol error it may result from network timeout
+[2026-06-23T07:56:48.738 error Netsdk:91182 7152:15552 DevConfig.cpp:2073]Protocol error it may result from network timeout
+[2026-06-23T07:56:49.239 error Netsdk:91182 7152:15552 DevConfig.cpp:2073]Protocol error it may result from network timeout
+[2026-06-23T07:56:49.842 error Netsdk:91182 7152:24356 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T07:56:49.843 info Netsdk:91182 7152:15552 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000012445CA8860.
+[2026-06-23T07:56:51.980 info Netsdk:91182 7152:15552 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000012445CA8860. nChannelID:2. rType:0
+[2026-06-23T07:56:53.119 error Netsdk:91182 7152:15552 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T07:56:53.119 info Netsdk:91182 7152:15552 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T07:56:53.309 info Netsdk:91182 7152:15552 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T07:56:53.309 info Netsdk:91182 7152:15552 TPTCPClient.cpp:553]Connect Client Port : 60128
+[2026-06-23T07:56:53.309 info Netsdk:91182 7152:15552 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T07:56:53.309 info Netsdk:91182 7152:15552 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T07:56:53.348 info Netsdk:91182 7152:15552 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:1170913712
+[2026-06-23T07:56:53.350 info Netsdk:91182 7152:15552 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1170913712, bTrue=1.]
+[2026-06-23T07:56:53.361 info Netsdk:91182 7152:15552 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T07:56:57.810 info Netsdk:91182 7152:15552 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000012445CA8860, nChannelID:2, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:00000124400C0FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T07:56:57.810 info Netsdk:91182 7152:15552 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T07:56:57.818 info Netsdk:91182 7152:15552 Utils.cpp:5157]mutil NIC client
+[2026-06-23T07:56:57.828 error Netsdk:91182 7152:15552 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T07:56:57.828 info Netsdk:91182 7152:15552 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T07:56:57.832 info Netsdk:91182 7152:15552 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T07:56:57.832 info Netsdk:91182 7152:15552 TPTCPClient.cpp:553]Connect Client Port : 60133
+[2026-06-23T07:56:57.832 info Netsdk:91182 7152:15552 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T07:56:57.832 info Netsdk:91182 7152:15552 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T07:56:57.975 info Netsdk:91182 7152:15552 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1246597104.
+[2026-06-23T07:56:59.762 info Netsdk:91182 7152:15552 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1246597104.
+[2026-06-23T07:56:59.763 info Netsdk:91182 7152:15552 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T07:59:01.660 info Netsdk:91182 7152:15552 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:1170913712.
+[2026-06-23T07:59:01.675 info Netsdk:91182 7152:15552 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T07:59:01.676 info Netsdk:91182 7152:15552 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:0000012445CA8860.
+[2026-06-23T07:59:01.691 error Netsdk:91182 7152:15552 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T07:59:01.692 info Netsdk:91182 7152:15552 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:01:15.730
+[2026-06-23T08:01:15.730 info Netsdk:91182 18392:7348 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:01:15.734 info Netsdk:91182 18392:7348 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000002357DC80000
+
+[2026-06-23T08:01:15.735 info Netsdk:91182 18392:7348 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:01:18.458 info Netsdk:91182 18392:7348 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000002357755F090, pstOutParam:000002357640AD30.
+[2026-06-23T08:01:18.458 info Netsdk:91182 18392:7348 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:01:18.458 info Netsdk:91182 18392:7348 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:01:18.484 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:18.484 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52956
+[2026-06-23T08:01:20.611 info Netsdk:91182 18392:7348 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000002357A4E7850.
+[2026-06-23T08:01:20.808 error Netsdk:91182 18392:17624 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:01:22.399 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:0. rType:0
+[2026-06-23T08:01:23.649 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:01:23.649 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:01:23.783 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:23.783 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52957
+[2026-06-23T08:01:23.783 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:23.783 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:23.797 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2052114336
+[2026-06-23T08:01:23.798 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052114336, bTrue=1.]
+[2026-06-23T08:01:23.802 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:25.534 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052114336, bTrue=0.]
+[2026-06-23T08:01:25.534 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:25.534 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2052114336.
+[2026-06-23T08:01:25.542 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:01:27.592 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:1. rType:0
+[2026-06-23T08:01:28.985 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:01:28.985 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:01:28.993 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:28.993 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52958
+[2026-06-23T08:01:28.993 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:28.993 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:29.051 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2052062736
+[2026-06-23T08:01:29.051 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052062736, bTrue=1.]
+[2026-06-23T08:01:29.051 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:37.257 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052062736, bTrue=0.]
+[2026-06-23T08:01:37.258 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:37.258 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2052062736.
+[2026-06-23T08:01:37.275 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:01:37.588 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:2. rType:0
+[2026-06-23T08:01:38.299 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:01:38.299 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:01:38.318 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:38.318 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52959
+[2026-06-23T08:01:38.318 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:38.318 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:38.357 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2128015520
+[2026-06-23T08:01:38.357 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=1.]
+[2026-06-23T08:01:38.357 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:42.566 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=0.]
+[2026-06-23T08:01:42.567 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:42.567 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2128015520.
+[2026-06-23T08:01:42.582 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:01:42.827 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:3. rType:0
+[2026-06-23T08:01:43.877 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:01:43.877 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:01:43.896 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:43.896 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52962
+[2026-06-23T08:01:43.896 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:43.896 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:43.922 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2128015520
+[2026-06-23T08:01:43.922 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=1.]
+[2026-06-23T08:01:43.922 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:48.330 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=0.]
+[2026-06-23T08:01:48.330 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:01:48.330 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2128015520.
+[2026-06-23T08:01:48.341 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:01:48.867 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:4. rType:0
+[2026-06-23T08:01:48.878 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:01:48.879 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:01:48.895 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:01:48.895 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 52963
+[2026-06-23T08:01:48.895 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:48.895 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:01:49.020 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2128015520
+[2026-06-23T08:01:49.020 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=1.]
+[2026-06-23T08:01:49.020 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:02:29.418 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2128015520, bTrue=0.]
+[2026-06-23T08:02:29.418 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:02:29.418 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2128015520.
+[2026-06-23T08:02:29.430 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:02:30.958 info Netsdk:91182 18392:7348 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000002357A4E7850, nChannelID:4, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:00000235776B0FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:02:30.958 info Netsdk:91182 18392:7348 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:02:30.960 info Netsdk:91182 18392:7348 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:02:31.773 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:02:31.793 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:02:31.799 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:02:31.799 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 64885
+[2026-06-23T08:02:31.799 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:02:31.799 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:02:32.396 info Netsdk:91182 18392:7348 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:2052064096.
+[2026-06-23T08:02:32.525 info Netsdk:91182 18392:7348 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002357A4E7850. nChannelID:4. rType:0
+[2026-06-23T08:02:32.543 error Netsdk:91182 18392:7348 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:02:32.543 info Netsdk:91182 18392:7348 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:02:32.550 info Netsdk:91182 18392:7348 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:02:32.550 info Netsdk:91182 18392:7348 TPTCPClient.cpp:553]Connect Client Port : 64886
+[2026-06-23T08:02:32.550 info Netsdk:91182 18392:7348 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:02:32.550 info Netsdk:91182 18392:7348 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:02:32.569 info Netsdk:91182 18392:7348 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2052115104
+[2026-06-23T08:02:32.569 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052115104, bTrue=1.]
+[2026-06-23T08:02:32.569 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:02:57.789 info Netsdk:91182 18392:7348 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:2052064096.
+[2026-06-23T08:02:57.790 info Netsdk:91182 18392:7348 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:02:59.336 info Netsdk:91182 18392:7348 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052115104, bTrue=0.]
+[2026-06-23T08:02:59.336 info Netsdk:91182 18392:7348 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:02:59.336 info Netsdk:91182 18392:7348 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2052115104.
+[2026-06-23T08:02:59.350 info Netsdk:91182 18392:7348 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:03:00.631 info Netsdk:91182 18392:7348 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000002357A4E7850.
+[2026-06-23T08:03:00.645 error Netsdk:91182 18392:7348 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:03:00.646 info Netsdk:91182 18392:7348 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:16:55.038
+[2026-06-23T08:16:55.040 info Netsdk:91182 8720:17608 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:16:55.043 info Netsdk:91182 8720:17608 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000022915670000
+
+[2026-06-23T08:16:55.045 info Netsdk:91182 8720:17608 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:17:03.204 info Netsdk:91182 8720:17608 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000002290F10F090, pstOutParam:000002290E01AD30.
+[2026-06-23T08:17:03.204 info Netsdk:91182 8720:17608 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:17:03.205 info Netsdk:91182 8720:17608 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:17:03.224 info Netsdk:91182 8720:17608 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:17:03.224 info Netsdk:91182 8720:17608 TPTCPClient.cpp:553]Connect Client Port : 65013
+[2026-06-23T08:17:06.464 info Netsdk:91182 8720:17608 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000022912047850.
+[2026-06-23T08:17:06.722 error Netsdk:91182 8720:14804 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:17:40.162 info Netsdk:91182 8720:17608 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000022912047850. nChannelID:6. rType:0
+[2026-06-23T08:17:41.161 error Netsdk:91182 8720:17608 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:17:41.161 info Netsdk:91182 8720:17608 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:17:41.359 info Netsdk:91182 8720:17608 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:17:41.359 info Netsdk:91182 8720:17608 TPTCPClient.cpp:553]Connect Client Port : 65019
+[2026-06-23T08:17:41.360 info Netsdk:91182 8720:17608 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:17:41.360 info Netsdk:91182 8720:17608 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:17:41.368 info Netsdk:91182 8720:17608 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:302324256
+[2026-06-23T08:17:41.368 info Netsdk:91182 8720:17608 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=302324256, bTrue=1.]
+[2026-06-23T08:17:41.484 info Netsdk:91182 8720:17608 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:17:47.338 info Netsdk:91182 8720:17608 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=302324256, bTrue=0.]
+[2026-06-23T08:17:47.339 info Netsdk:91182 8720:17608 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:17:47.340 info Netsdk:91182 8720:17608 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:302324256.
+[2026-06-23T08:17:47.358 info Netsdk:91182 8720:17608 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:17:47.946 info Netsdk:91182 8720:17608 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000022912047850. nChannelID:5. rType:0
+[2026-06-23T08:17:47.953 error Netsdk:91182 8720:17608 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:17:47.953 info Netsdk:91182 8720:17608 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:17:47.971 info Netsdk:91182 8720:17608 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:17:47.971 info Netsdk:91182 8720:17608 TPTCPClient.cpp:553]Connect Client Port : 65021
+[2026-06-23T08:17:47.971 info Netsdk:91182 8720:17608 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:17:47.971 info Netsdk:91182 8720:17608 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:17:48.015 info Netsdk:91182 8720:17608 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:302439120
+[2026-06-23T08:17:48.015 info Netsdk:91182 8720:17608 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=302439120, bTrue=1.]
+[2026-06-23T08:17:48.015 info Netsdk:91182 8720:17608 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+Begin Time:2026-06-23T08:18:56.424
+[2026-06-23T08:18:56.424 info Netsdk:91182 3340:4464 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:18:56.427 info Netsdk:91182 3340:4464 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000001CF51EB0000
+
+[2026-06-23T08:18:56.427 info Netsdk:91182 3340:4464 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:19:04.122 info Netsdk:91182 3340:4464 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001CF4B8AF090, pstOutParam:000001CF4A72AD30.
+[2026-06-23T08:19:04.122 info Netsdk:91182 3340:4464 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:19:04.122 info Netsdk:91182 3340:4464 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:19:04.127 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:04.127 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49798
+[2026-06-23T08:19:04.859 info Netsdk:91182 3340:4464 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000001CF4E888860.
+[2026-06-23T08:19:04.939 error Netsdk:91182 3340:22388 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:19:08.931 info Netsdk:91182 3340:4464 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000001CF4E888860. nChannelID:5. rType:0
+[2026-06-23T08:19:09.761 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:09.761 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:09.872 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:09.872 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49802
+[2026-06-23T08:19:09.872 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:09.872 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:09.882 info Netsdk:91182 3340:4464 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:1317648832
+[2026-06-23T08:19:09.882 info Netsdk:91182 3340:4464 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1317648832, bTrue=1.]
+[2026-06-23T08:19:09.884 info Netsdk:91182 3340:4464 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:19:12.413 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:12.413 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:12.417 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:12.438 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:12.438 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:12.443 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:12.443 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49803
+[2026-06-23T08:19:12.443 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:12.443 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:12.658 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392648736.
+[2026-06-23T08:19:27.658 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392648736.
+[2026-06-23T08:19:27.661 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:28.075 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:28.075 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:28.077 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:28.107 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:28.107 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:28.118 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:28.118 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49804
+[2026-06-23T08:19:28.118 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:28.118 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:28.347 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1317696544.
+[2026-06-23T08:19:39.180 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1317696544.
+[2026-06-23T08:19:39.181 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:39.696 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:39.698 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:39.699 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:39.724 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:39.724 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:39.728 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:39.728 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49807
+[2026-06-23T08:19:39.728 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:39.728 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:40.075 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392652304.
+[2026-06-23T08:19:41.516 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392652304.
+[2026-06-23T08:19:41.516 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:41.715 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:41.716 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:41.719 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:41.733 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:41.733 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:41.747 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:41.747 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49808
+[2026-06-23T08:19:41.747 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:41.747 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:42.069 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392652304.
+[2026-06-23T08:19:42.518 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392652304.
+[2026-06-23T08:19:42.518 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:42.783 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:42.783 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:42.785 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:42.798 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:42.798 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:42.803 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:42.803 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49809
+[2026-06-23T08:19:42.803 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:42.803 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:42.972 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392648192.
+[2026-06-23T08:19:43.613 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392648192.
+[2026-06-23T08:19:43.613 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:43.832 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:43.832 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:43.833 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:43.840 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:43.840 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:43.855 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:43.855 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49810
+[2026-06-23T08:19:43.855 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:43.855 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:44.116 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392648192.
+[2026-06-23T08:19:44.476 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392648192.
+[2026-06-23T08:19:44.477 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:44.702 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:44.702 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:44.703 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:44.710 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:44.710 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:44.714 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:44.714 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49811
+[2026-06-23T08:19:44.714 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:44.714 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:44.911 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392648192.
+[2026-06-23T08:19:45.325 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392648192.
+[2026-06-23T08:19:45.326 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:45.537 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:45.537 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:45.540 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:45.548 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:45.548 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:45.552 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:45.552 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49812
+[2026-06-23T08:19:45.552 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:45.552 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:45.769 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392648192.
+[2026-06-23T08:19:46.142 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392648192.
+[2026-06-23T08:19:46.142 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:46.294 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:46.295 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:46.296 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:46.331 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:46.331 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:46.335 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:46.335 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49813
+[2026-06-23T08:19:46.335 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:46.335 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:46.540 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392652304.
+[2026-06-23T08:19:46.898 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392652304.
+[2026-06-23T08:19:46.898 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:47.117 info Netsdk:91182 3340:4464 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001CF4E888860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001CF4BA00FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:19:47.117 info Netsdk:91182 3340:4464 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:19:47.119 info Netsdk:91182 3340:4464 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:19:47.128 error Netsdk:91182 3340:4464 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:19:47.128 info Netsdk:91182 3340:4464 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:19:47.144 info Netsdk:91182 3340:4464 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:19:47.144 info Netsdk:91182 3340:4464 TPTCPClient.cpp:553]Connect Client Port : 49814
+[2026-06-23T08:19:47.144 info Netsdk:91182 3340:4464 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:47.144 info Netsdk:91182 3340:4464 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:19:47.278 info Netsdk:91182 3340:4464 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1392265920.
+[2026-06-23T08:19:48.305 info Netsdk:91182 3340:4464 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:1392265920.
+[2026-06-23T08:19:48.306 info Netsdk:91182 3340:4464 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:19:51.292 info Netsdk:91182 3340:4464 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:1317648832.
+[2026-06-23T08:19:51.307 info Netsdk:91182 3340:4464 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:19:51.310 info Netsdk:91182 3340:4464 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000001CF4E888860.
+[2026-06-23T08:19:51.356 error Netsdk:91182 3340:4464 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:19:51.357 info Netsdk:91182 3340:4464 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:21:51.497
+[2026-06-23T08:21:51.497 info Netsdk:91182 21272:25884 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:21:51.500 info Netsdk:91182 21272:25884 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000001C621780000
+
+[2026-06-23T08:21:51.500 info Netsdk:91182 21272:25884 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:21:54.799 info Netsdk:91182 21272:25884 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001C61B29F090, pstOutParam:000001C61A1A6D30.
+[2026-06-23T08:21:54.799 info Netsdk:91182 21272:25884 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:21:54.799 info Netsdk:91182 21272:25884 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:21:54.805 info Netsdk:91182 21272:25884 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:21:54.805 info Netsdk:91182 21272:25884 TPTCPClient.cpp:553]Connect Client Port : 50694
+[2026-06-23T08:21:55.436 info Netsdk:91182 21272:25884 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000001C61E1B8860.
+[2026-06-23T08:21:55.460 error Netsdk:91182 21272:1984 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:22:01.364 info Netsdk:91182 21272:25884 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000001C61E1B8860. nChannelID:5. rType:0
+[2026-06-23T08:22:01.918 error Netsdk:91182 21272:25884 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:22:01.918 info Netsdk:91182 21272:25884 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:22:02.034 info Netsdk:91182 21272:25884 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:22:02.034 info Netsdk:91182 21272:25884 TPTCPClient.cpp:553]Connect Client Port : 50695
+[2026-06-23T08:22:02.034 info Netsdk:91182 21272:25884 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:22:02.034 info Netsdk:91182 21272:25884 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:22:02.041 info Netsdk:91182 21272:25884 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:504595040
+[2026-06-23T08:22:02.041 info Netsdk:91182 21272:25884 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=504595040, bTrue=1.]
+[2026-06-23T08:22:02.044 info Netsdk:91182 21272:25884 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:22:06.195 info Netsdk:91182 21272:25884 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001C61E1B8860, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001C61A070FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:22:06.195 info Netsdk:91182 21272:25884 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:22:06.196 info Netsdk:91182 21272:25884 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:22:06.205 error Netsdk:91182 21272:25884 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:22:06.205 info Netsdk:91182 21272:25884 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:22:06.218 info Netsdk:91182 21272:25884 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:22:06.218 info Netsdk:91182 21272:25884 TPTCPClient.cpp:553]Connect Client Port : 50696
+[2026-06-23T08:22:06.218 info Netsdk:91182 21272:25884 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:22:06.218 info Netsdk:91182 21272:25884 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:22:06.401 info Netsdk:91182 21272:25884 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:505199040.
+[2026-06-23T08:22:21.001 info Netsdk:91182 21272:25884 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:505199040.
+[2026-06-23T08:22:21.002 info Netsdk:91182 21272:25884 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:22:23.716 info Netsdk:91182 21272:25884 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:504595040.
+[2026-06-23T08:22:23.726 info Netsdk:91182 21272:25884 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:22:23.727 info Netsdk:91182 21272:25884 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000001C61E1B8860.
+[2026-06-23T08:22:23.790 error Netsdk:91182 21272:25884 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:22:23.790 info Netsdk:91182 21272:25884 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:22:39.303
+[2026-06-23T08:22:39.303 info Netsdk:91182 7824:13528 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:22:39.307 info Netsdk:91182 7824:13528 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000002D8ABBC0000
+
+[2026-06-23T08:22:39.307 info Netsdk:91182 7824:13528 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+Begin Time:2026-06-23T08:26:11.321
+[2026-06-23T08:26:11.322 info Netsdk:91182 7496:19808 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:26:11.325 info Netsdk:91182 7496:19808 AVNetSDKMgr.cpp:551]avnetsdk module handle: 00000151090C0000
+
+[2026-06-23T08:26:11.326 info Netsdk:91182 7496:19808 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:26:17.563 info Netsdk:91182 7496:19808 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000015102BBF090, pstOutParam:0000015101A72D30.
+[2026-06-23T08:26:17.563 info Netsdk:91182 7496:19808 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:26:17.563 info Netsdk:91182 7496:19808 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:26:17.569 info Netsdk:91182 7496:19808 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:26:17.569 info Netsdk:91182 7496:19808 TPTCPClient.cpp:553]Connect Client Port : 62064
+[2026-06-23T08:26:18.564 info Netsdk:91182 7496:19808 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000015105B47850.
+[2026-06-23T08:26:18.753 error Netsdk:91182 7496:2568 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:26:22.405 info Netsdk:91182 7496:19808 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000015105B47850. nChannelID:5. rType:0
+[2026-06-23T08:26:24.526 error Netsdk:91182 7496:19808 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:26:24.526 info Netsdk:91182 7496:19808 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:26:24.635 info Netsdk:91182 7496:19808 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:26:24.635 info Netsdk:91182 7496:19808 TPTCPClient.cpp:553]Connect Client Port : 62065
+[2026-06-23T08:26:24.635 info Netsdk:91182 7496:19808 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:26:24.635 info Netsdk:91182 7496:19808 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:26:24.653 info Netsdk:91182 7496:19808 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:95728368
+[2026-06-23T08:26:24.653 info Netsdk:91182 7496:19808 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=95728368, bTrue=1.]
+[2026-06-23T08:26:24.655 info Netsdk:91182 7496:19808 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:26:40.564 info Netsdk:91182 7496:19808 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000015105B47850, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:0000015102D10FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:26:40.564 info Netsdk:91182 7496:19808 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:26:40.565 info Netsdk:91182 7496:19808 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:26:41.046 error Netsdk:91182 7496:19808 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:26:41.046 info Netsdk:91182 7496:19808 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:26:41.050 info Netsdk:91182 7496:19808 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:26:41.050 info Netsdk:91182 7496:19808 TPTCPClient.cpp:553]Connect Client Port : 59731
+[2026-06-23T08:26:41.050 info Netsdk:91182 7496:19808 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:26:41.051 info Netsdk:91182 7496:19808 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:26:41.461 info Netsdk:91182 7496:19808 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:95754784.
+[2026-06-23T08:27:46.895 info Netsdk:91182 7496:19808 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:95728368.
+[2026-06-23T08:27:46.914 info Netsdk:91182 7496:19808 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:27:46.914 info Netsdk:91182 7496:19808 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:95754784.
+[2026-06-23T08:27:46.915 info Netsdk:91182 7496:19808 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:27:46.915 info Netsdk:91182 7496:19808 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:0000015105B47850.
+[2026-06-23T08:27:46.953 error Netsdk:91182 7496:19808 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:27:46.953 info Netsdk:91182 7496:19808 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:29:44.305
+[2026-06-23T08:29:44.306 info Netsdk:91182 4212:10212 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:29:44.309 info Netsdk:91182 4212:10212 AVNetSDKMgr.cpp:551]avnetsdk module handle: 00000158D9830000
+
+[2026-06-23T08:29:44.309 info Netsdk:91182 4212:10212 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:29:46.616 info Netsdk:91182 4212:10212 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:00000158D325F090, pstOutParam:00000158D2176D30.
+[2026-06-23T08:29:46.616 info Netsdk:91182 4212:10212 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:29:46.617 info Netsdk:91182 4212:10212 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:29:46.634 info Netsdk:91182 4212:10212 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:29:46.634 info Netsdk:91182 4212:10212 TPTCPClient.cpp:553]Connect Client Port : 50842
+[2026-06-23T08:29:47.765 info Netsdk:91182 4212:10212 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:00000158D6277850.
+[2026-06-23T08:29:47.960 error Netsdk:91182 4212:5476 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:29:51.523 info Netsdk:91182 4212:10212 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:00000158D6277850. nChannelID:5. rType:0
+[2026-06-23T08:29:52.526 error Netsdk:91182 4212:10212 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:29:52.527 info Netsdk:91182 4212:10212 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:29:52.635 info Netsdk:91182 4212:10212 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:29:52.635 info Netsdk:91182 4212:10212 TPTCPClient.cpp:553]Connect Client Port : 50846
+[2026-06-23T08:29:52.635 info Netsdk:91182 4212:10212 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:29:52.635 info Netsdk:91182 4212:10212 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:29:52.719 info Netsdk:91182 4212:10212 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:-702033152
+[2026-06-23T08:29:52.719 info Netsdk:91182 4212:10212 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=-702033152, bTrue=1.]
+[2026-06-23T08:29:52.722 info Netsdk:91182 4212:10212 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:29:57.018 info Netsdk:91182 4212:10212 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:00000158D6277850, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:00000158D2070FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:29:57.018 info Netsdk:91182 4212:10212 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:29:57.021 info Netsdk:91182 4212:10212 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:29:58.460 error Netsdk:91182 4212:10212 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:29:58.460 info Netsdk:91182 4212:10212 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:29:58.464 info Netsdk:91182 4212:10212 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:29:58.464 info Netsdk:91182 4212:10212 TPTCPClient.cpp:553]Connect Client Port : 50847
+[2026-06-23T08:29:58.464 info Netsdk:91182 4212:10212 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:29:58.464 info Netsdk:91182 4212:10212 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:29:58.932 info Netsdk:91182 4212:10212 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:-626950160.
+[2026-06-23T08:30:07.200 info Netsdk:91182 4212:10212 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:-702033152.
+[2026-06-23T08:30:07.207 info Netsdk:91182 4212:10212 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T08:30:07.207 info Netsdk:91182 4212:10212 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:-626950160.
+[2026-06-23T08:30:07.207 info Netsdk:91182 4212:10212 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T08:30:07.207 info Netsdk:91182 4212:10212 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:00000158D6277850.
+[2026-06-23T08:30:07.709 error Netsdk:91182 4212:10212 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:30:07.709 info Netsdk:91182 4212:10212 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:37:31.281
+[2026-06-23T08:37:31.282 info Netsdk:91182 15088:12508 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:37:31.285 info Netsdk:91182 15088:12508 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000001B533220000
+
+[2026-06-23T08:37:31.288 info Netsdk:91182 15088:12508 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:37:45.509 info Netsdk:91182 15088:12508 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001B52CC7F1B0, pstOutParam:000001B52BB56D30.
+[2026-06-23T08:37:45.509 info Netsdk:91182 15088:12508 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:37:45.511 info Netsdk:91182 15088:12508 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:37:45.531 info Netsdk:91182 15088:12508 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:37:45.531 info Netsdk:91182 15088:12508 TPTCPClient.cpp:553]Connect Client Port : 57193
+[2026-06-23T08:37:47.341 info Netsdk:91182 15088:12508 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000001B52FC17850.
+[2026-06-23T08:37:47.568 error Netsdk:91182 15088:18468 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:37:50.028 info Netsdk:91182 15088:12508 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000001B52FC17850. nChannelID:5. rType:0
+[2026-06-23T08:37:50.879 error Netsdk:91182 15088:12508 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:37:50.879 info Netsdk:91182 15088:12508 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:37:51.073 info Netsdk:91182 15088:12508 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:37:51.074 info Netsdk:91182 15088:12508 TPTCPClient.cpp:553]Connect Client Port : 57194
+[2026-06-23T08:37:51.074 info Netsdk:91182 15088:12508 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:37:51.074 info Netsdk:91182 15088:12508 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:37:51.172 info Netsdk:91182 15088:12508 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:801293168
+[2026-06-23T08:37:51.172 info Netsdk:91182 15088:12508 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=801293168, bTrue=1.]
+[2026-06-23T08:37:51.186 info Netsdk:91182 15088:12508 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:37:54.247 info Netsdk:91182 15088:12508 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001B52FC17850, nChannelID:5, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001B52CDD0FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:37:54.247 info Netsdk:91182 15088:12508 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:37:54.250 info Netsdk:91182 15088:12508 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:37:54.259 error Netsdk:91182 15088:12508 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:37:54.259 info Netsdk:91182 15088:12508 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:37:54.274 info Netsdk:91182 15088:12508 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:37:54.274 info Netsdk:91182 15088:12508 TPTCPClient.cpp:553]Connect Client Port : 57195
+[2026-06-23T08:37:54.274 info Netsdk:91182 15088:12508 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:37:54.274 info Netsdk:91182 15088:12508 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:37:54.359 info Netsdk:91182 15088:12508 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:775187520.
+[2026-06-23T08:38:15.510 info Netsdk:91182 15088:12508 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000001B52FC17850.
+[2026-06-23T08:38:15.606 error Netsdk:91182 15088:12508 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:38:15.607 info Netsdk:91182 15088:12508 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T08:40:28.917
+[2026-06-23T08:40:28.917 info Netsdk:91182 18144:24168 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T08:40:28.921 info Netsdk:91182 18144:24168 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000019657F90000
+
+[2026-06-23T08:40:28.921 info Netsdk:91182 18144:24168 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T08:40:31.550 info Netsdk:91182 18144:24168 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:00000196519EF090, pstOutParam:0000019650906D30.
+[2026-06-23T08:40:31.550 info Netsdk:91182 18144:24168 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T08:40:31.550 info Netsdk:91182 18144:24168 devprob.cpp:3815]login with localIP:
+[2026-06-23T08:40:31.566 info Netsdk:91182 18144:24168 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:40:31.566 info Netsdk:91182 18144:24168 TPTCPClient.cpp:553]Connect Client Port : 50873
+[2026-06-23T08:40:32.332 info Netsdk:91182 18144:24168 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:00000196549C7FA0.
+[2026-06-23T08:40:32.382 error Netsdk:91182 18144:14712 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T08:40:32.923 info Netsdk:91182 18144:24168 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:00000196549C7FA0, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:00000196507F0FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T08:40:32.923 info Netsdk:91182 18144:24168 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T08:40:32.924 info Netsdk:91182 18144:24168 Utils.cpp:5157]mutil NIC client
+[2026-06-23T08:40:32.998 error Netsdk:91182 18144:24168 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:40:32.998 info Netsdk:91182 18144:24168 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:40:33.004 info Netsdk:91182 18144:24168 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:40:33.004 info Netsdk:91182 18144:24168 TPTCPClient.cpp:553]Connect Client Port : 50874
+[2026-06-23T08:40:33.004 info Netsdk:91182 18144:24168 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:40:33.004 info Netsdk:91182 18144:24168 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:40:33.172 info Netsdk:91182 18144:24168 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:1419628400.
+[2026-06-23T08:40:37.200 info Netsdk:91182 18144:24168 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:00000196549C7FA0. nChannelID:5. rType:0
+[2026-06-23T08:40:37.729 error Netsdk:91182 18144:24168 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T08:40:37.729 info Netsdk:91182 18144:24168 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T08:40:37.845 info Netsdk:91182 18144:24168 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T08:40:37.845 info Netsdk:91182 18144:24168 TPTCPClient.cpp:553]Connect Client Port : 50875
+[2026-06-23T08:40:37.845 info Netsdk:91182 18144:24168 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:40:37.845 info Netsdk:91182 18144:24168 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T08:40:37.874 info Netsdk:91182 18144:24168 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:1419620608
+[2026-06-23T08:40:37.874 info Netsdk:91182 18144:24168 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1419620608, bTrue=1.]
+[2026-06-23T08:40:37.877 info Netsdk:91182 18144:24168 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T08:41:04.486 info Netsdk:91182 18144:24168 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:00000196549C7FA0.
+[2026-06-23T08:41:04.550 error Netsdk:91182 18144:24168 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T08:41:04.550 info Netsdk:91182 18144:24168 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T10:15:17.297
+[2026-06-23T10:15:17.298 info Netsdk:91182 25564:27420 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T10:15:17.301 info Netsdk:91182 25564:27420 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000014EAEEC0000
+
+[2026-06-23T10:15:17.302 info Netsdk:91182 25564:27420 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T10:15:58.790 info Netsdk:91182 25564:27420 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000014EA880F090, pstOutParam:0000014EA76C6D30.
+[2026-06-23T10:15:58.790 info Netsdk:91182 25564:27420 netsdk.cpp:1025]IP:192.168.27.57, port:3777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:15:58.790 info Netsdk:91182 25564:27420 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:16:00.301 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 0.0.0.0 
+[2026-06-23T10:16:00.301 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 54553
+[2026-06-23T10:16:00.301 error Netsdk:91182 25564:27420 TPTCPClient.cpp:558]Connect host failed, ip:192.168.27.57
+[2026-06-23T10:16:00.301 error Netsdk:91182 25564:27420 devprob.cpp:3854]Login failed, Failed to create main connection
+[2026-06-23T10:16:00.305 error Netsdk:91182 25564:27420 Manager.cpp:13479]device is NULL
+[2026-06-23T10:16:00.305 error Netsdk:91182 25564:27420 Manager.cpp:13597]Login device failed, errorcode:9!
+[2026-06-23T10:16:00.305 error Netsdk:91182 25564:27420 netsdk.cpp:1085]Login failed, ip:192.168.27.57, port:3777, specCap:0!
+[2026-06-23T10:16:00.305 info Netsdk:91182 25564:27420 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:9, login ID:0000000000000000.
+[2026-06-23T10:17:02.388 info Netsdk:91182 25564:27420 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000014EA880F090, pstOutParam:0000014EA76C6D30.
+[2026-06-23T10:17:02.388 info Netsdk:91182 25564:27420 netsdk.cpp:1025]IP:192.168.27.57, port:3777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:17:02.388 info Netsdk:91182 25564:27420 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:17:03.888 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 0.0.0.0 
+[2026-06-23T10:17:03.888 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 56455
+[2026-06-23T10:17:03.888 error Netsdk:91182 25564:27420 TPTCPClient.cpp:558]Connect host failed, ip:192.168.27.57
+[2026-06-23T10:17:03.888 error Netsdk:91182 25564:27420 devprob.cpp:3854]Login failed, Failed to create main connection
+[2026-06-23T10:17:03.888 error Netsdk:91182 25564:27420 Manager.cpp:13479]device is NULL
+[2026-06-23T10:17:03.888 error Netsdk:91182 25564:27420 Manager.cpp:13597]Login device failed, errorcode:9!
+[2026-06-23T10:17:03.888 error Netsdk:91182 25564:27420 netsdk.cpp:1085]Login failed, ip:192.168.27.57, port:3777, specCap:0!
+[2026-06-23T10:17:03.888 info Netsdk:91182 25564:27420 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:9, login ID:0000000000000000.
+[2026-06-23T10:18:11.654 info Netsdk:91182 25564:27420 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000014EA880F090, pstOutParam:0000014EA76C6D30.
+[2026-06-23T10:18:11.654 info Netsdk:91182 25564:27420 netsdk.cpp:1025]IP:192.168.27.57, port:37777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:18:11.654 info Netsdk:91182 25564:27420 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:18:11.669 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:18:11.669 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 55361
+[2026-06-23T10:18:11.727 error Netsdk:91182 25564:25668 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:18:11.728 info Netsdk:91182 25564:27420 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000014EAB7B7940.
+[2026-06-23T10:18:15.911 info Netsdk:91182 25564:27420 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000014EAB7B7940. nChannelID:0. rType:0
+[2026-06-23T10:18:15.925 error Netsdk:91182 25564:25668 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:18:15.935 error Netsdk:91182 25564:27420 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:18:15.935 info Netsdk:91182 25564:27420 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:18:16.208 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:18:16.208 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 55362
+[2026-06-23T10:18:16.208 info Netsdk:91182 25564:27420 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:16.208 info Netsdk:91182 25564:27420 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:16.211 info Netsdk:91182 25564:27420 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:-1417936208
+[2026-06-23T10:18:16.213 info Netsdk:91182 25564:27420 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=-1417936208, bTrue=1.]
+[2026-06-23T10:18:16.364 error Netsdk:91182 25564:25668 RealPlayAndPlayBackUtil.cpp:437]nKeyIDLen or nKeyLen is 0
+[2026-06-23T10:18:16.481 info Netsdk:91182 25564:27420 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:18:25.298 info Netsdk:91182 25564:27420 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000014EAB7B7940, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:0000014EA8960FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:18:25.299 info Netsdk:91182 25564:27420 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:18:25.300 info Netsdk:91182 25564:27420 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:18:25.307 error Netsdk:91182 25564:27420 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:18:25.307 info Netsdk:91182 25564:27420 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:18:25.323 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:18:25.323 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 56426
+[2026-06-23T10:18:25.323 info Netsdk:91182 25564:27420 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:25.323 info Netsdk:91182 25564:27420 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:25.332 info Netsdk:91182 25564:27420 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:-1417815280.
+[2026-06-23T10:18:34.316 info Netsdk:91182 25564:27420 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:-1417815280.
+[2026-06-23T10:18:34.316 info Netsdk:91182 25564:27420 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T10:18:36.519 info Netsdk:91182 25564:27420 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000014EAB7B7940, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:0000014EA8960FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:18:36.519 info Netsdk:91182 25564:27420 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:18:36.521 info Netsdk:91182 25564:27420 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:18:36.526 error Netsdk:91182 25564:27420 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:18:36.526 info Netsdk:91182 25564:27420 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:18:36.540 info Netsdk:91182 25564:27420 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:18:36.540 info Netsdk:91182 25564:27420 TPTCPClient.cpp:553]Connect Client Port : 56428
+[2026-06-23T10:18:36.540 info Netsdk:91182 25564:27420 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:36.540 info Netsdk:91182 25564:27420 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:18:36.548 info Netsdk:91182 25564:27420 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:-1417817264.
+Begin Time:2026-06-23T10:19:49.658
+[2026-06-23T10:19:49.659 info Netsdk:91182 22672:14568 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T10:19:49.662 info Netsdk:91182 22672:14568 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000024B7DBE0000
+
+[2026-06-23T10:19:49.662 info Netsdk:91182 22672:14568 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T10:19:55.591 info Netsdk:91182 22672:14568 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000024B776DF090, pstOutParam:0000024B765F6D30.
+[2026-06-23T10:19:55.591 info Netsdk:91182 22672:14568 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:19:55.591 info Netsdk:91182 22672:14568 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:19:55.596 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:19:55.596 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58792
+[2026-06-23T10:19:56.266 info Netsdk:91182 22672:14568 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000024B7A548090.
+[2026-06-23T10:19:56.444 error Netsdk:91182 22672:7640 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T10:19:57.374 info Netsdk:91182 22672:14568 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000024B7A548090. nChannelID:0. rType:0
+[2026-06-23T10:19:57.922 error Netsdk:91182 22672:14568 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:19:57.922 info Netsdk:91182 22672:14568 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T10:19:58.044 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:19:58.044 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58793
+[2026-06-23T10:19:58.044 info Netsdk:91182 22672:14568 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:19:58.044 info Netsdk:91182 22672:14568 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:19:58.054 info Netsdk:91182 22672:14568 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2052370912
+[2026-06-23T10:19:58.054 info Netsdk:91182 22672:14568 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052370912, bTrue=1.]
+[2026-06-23T10:19:58.057 info Netsdk:91182 22672:14568 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:20:03.831 info Netsdk:91182 22672:14568 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052370912, bTrue=0.]
+[2026-06-23T10:20:03.836 info Netsdk:91182 22672:14568 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:20:03.837 info Netsdk:91182 22672:14568 netsdk.cpp:2287]Enter CLIENT_StopRealPlayEx. lRealHandle:2052370912.
+[2026-06-23T10:20:03.855 info Netsdk:91182 22672:14568 netsdk.cpp:2301]Leave CLIENT_StopRealPlayEx. ret:1
+[2026-06-23T10:20:19.306 info Netsdk:91182 22672:14568 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:0000024B7A548090.
+[2026-06-23T10:20:19.329 error Netsdk:91182 22672:14568 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T10:20:19.330 info Netsdk:91182 22672:14568 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+[2026-06-23T10:20:19.846 info Netsdk:91182 22672:14568 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:0000024B776DF630, pstOutParam:0000024B765F6D30.
+[2026-06-23T10:20:19.846 info Netsdk:91182 22672:14568 netsdk.cpp:1025]IP:192.168.27.57, port:37777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:20:19.846 info Netsdk:91182 22672:14568 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:20:19.861 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:20:19.861 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58795
+[2026-06-23T10:20:19.891 error Netsdk:91182 22672:7640 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:20:19.892 info Netsdk:91182 22672:14568 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:0000024B7A547940.
+[2026-06-23T10:20:21.234 info Netsdk:91182 22672:14568 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:0000024B7A547940. nChannelID:0. rType:0
+[2026-06-23T10:20:21.237 error Netsdk:91182 22672:7640 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:20:21.246 error Netsdk:91182 22672:14568 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:20:21.246 info Netsdk:91182 22672:14568 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:20:21.271 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:20:21.271 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58796
+[2026-06-23T10:20:21.271 info Netsdk:91182 22672:14568 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:21.271 info Netsdk:91182 22672:14568 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:21.276 info Netsdk:91182 22672:14568 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:2052366976
+[2026-06-23T10:20:21.276 info Netsdk:91182 22672:14568 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=2052366976, bTrue=1.]
+[2026-06-23T10:20:21.276 info Netsdk:91182 22672:14568 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:20:21.416 error Netsdk:91182 22672:7640 RealPlayAndPlayBackUtil.cpp:437]nKeyIDLen or nKeyLen is 0
+[2026-06-23T10:20:29.090 info Netsdk:91182 22672:14568 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000024B7A547940, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:0000024B74A20FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:20:29.090 info Netsdk:91182 22672:14568 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:20:29.091 info Netsdk:91182 22672:14568 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:20:29.098 error Netsdk:91182 22672:14568 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:20:29.098 info Netsdk:91182 22672:14568 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:20:29.107 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:20:29.107 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58798
+[2026-06-23T10:20:29.107 info Netsdk:91182 22672:14568 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:29.107 info Netsdk:91182 22672:14568 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:29.118 info Netsdk:91182 22672:14568 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:2029480704.
+[2026-06-23T10:20:31.281 info Netsdk:91182 22672:14568 netsdk.cpp:11061]Enter CLIENT_StopLoadPic. lAnalyzerHandle:2029480704.
+[2026-06-23T10:20:31.282 info Netsdk:91182 22672:14568 netsdk.cpp:11068]Leave CLIENT_StopLoadPic. ret:1.
+[2026-06-23T10:20:34.222 info Netsdk:91182 22672:14568 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:0000024B7A547940, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:0000024B74A20FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:20:34.222 info Netsdk:91182 22672:14568 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:20:34.223 info Netsdk:91182 22672:14568 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:20:34.227 error Netsdk:91182 22672:14568 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:20:34.227 info Netsdk:91182 22672:14568 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:20:34.231 info Netsdk:91182 22672:14568 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:20:34.231 info Netsdk:91182 22672:14568 TPTCPClient.cpp:553]Connect Client Port : 58799
+[2026-06-23T10:20:34.231 info Netsdk:91182 22672:14568 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:34.231 info Netsdk:91182 22672:14568 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:20:34.245 info Netsdk:91182 22672:14568 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:2029480704.
+Begin Time:2026-06-23T10:23:32.224
+[2026-06-23T10:23:32.224 info Netsdk:91182 11372:1696 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T10:23:32.228 info Netsdk:91182 11372:1696 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000001AF113D0000
+
+[2026-06-23T10:23:32.228 info Netsdk:91182 11372:1696 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T10:23:52.063 info Netsdk:91182 11372:1696 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001AF0AF2F090, pstOutParam:000001AF09E46D30.
+[2026-06-23T10:23:52.063 info Netsdk:91182 11372:1696 netsdk.cpp:1025]IP:192.168.27.57, port:37777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:23:52.064 info Netsdk:91182 11372:1696 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:23:52.081 info Netsdk:91182 11372:1696 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:23:52.081 info Netsdk:91182 11372:1696 TPTCPClient.cpp:553]Connect Client Port : 57216
+[2026-06-23T10:23:52.095 error Netsdk:91182 11372:1696 devprob.cpp:1962]Failed to login device , err:0
+[2026-06-23T10:23:52.095 error Netsdk:91182 11372:1696 devprob.cpp:3577]Parse login response err:0
+[2026-06-23T10:23:52.095 error Netsdk:91182 11372:1696 devprob.cpp:3978]Login failed, Failed to send login data
+[2026-06-23T10:23:52.096 error Netsdk:91182 11372:1696 Manager.cpp:13479]device is NULL
+[2026-06-23T10:23:52.096 error Netsdk:91182 11372:1696 Manager.cpp:13597]Login device failed, errorcode:1!
+[2026-06-23T10:23:52.096 error Netsdk:91182 11372:1696 netsdk.cpp:1085]Login failed, ip:192.168.27.57, port:37777, specCap:0!
+[2026-06-23T10:23:52.096 info Netsdk:91182 11372:1696 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:1, login ID:0000000000000000.
+[2026-06-23T10:23:56.677 info Netsdk:91182 11372:1696 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000001AF0AF2F090, pstOutParam:000001AF09E46D30.
+[2026-06-23T10:23:56.677 info Netsdk:91182 11372:1696 netsdk.cpp:1025]IP:192.168.27.57, port:37777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:23:56.677 info Netsdk:91182 11372:1696 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:23:56.691 info Netsdk:91182 11372:1696 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:23:56.691 info Netsdk:91182 11372:1696 TPTCPClient.cpp:553]Connect Client Port : 57217
+[2026-06-23T10:23:56.730 error Netsdk:91182 11372:26448 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:23:56.731 info Netsdk:91182 11372:1696 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000001AF0DF27940.
+[2026-06-23T10:23:58.063 info Netsdk:91182 11372:1696 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000001AF0DF27940. nChannelID:0. rType:0
+[2026-06-23T10:23:58.070 error Netsdk:91182 11372:26448 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:23:58.081 error Netsdk:91182 11372:1696 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:23:58.081 info Netsdk:91182 11372:1696 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:23:58.297 info Netsdk:91182 11372:1696 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:23:58.297 info Netsdk:91182 11372:1696 TPTCPClient.cpp:553]Connect Client Port : 57218
+[2026-06-23T10:23:58.297 info Netsdk:91182 11372:1696 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:23:58.297 info Netsdk:91182 11372:1696 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:23:58.301 info Netsdk:91182 11372:1696 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:209189600
+[2026-06-23T10:23:58.302 info Netsdk:91182 11372:1696 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=209189600, bTrue=1.]
+[2026-06-23T10:23:58.315 info Netsdk:91182 11372:1696 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:23:58.443 error Netsdk:91182 11372:26448 RealPlayAndPlayBackUtil.cpp:437]nKeyIDLen or nKeyLen is 0
+[2026-06-23T10:24:30.152 info Netsdk:91182 11372:1696 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000001AF0DF27940, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000001AF09D10FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:24:30.152 info Netsdk:91182 11372:1696 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:24:30.155 info Netsdk:91182 11372:1696 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:24:30.167 error Netsdk:91182 11372:1696 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:24:30.168 info Netsdk:91182 11372:1696 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:24:30.185 info Netsdk:91182 11372:1696 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:24:30.185 info Netsdk:91182 11372:1696 TPTCPClient.cpp:553]Connect Client Port : 57221
+[2026-06-23T10:24:30.185 info Netsdk:91182 11372:1696 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:24:30.185 info Netsdk:91182 11372:1696 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:24:30.201 info Netsdk:91182 11372:1696 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:234151632.
+[2026-06-23T10:32:20.070 info Netsdk:91182 11372:1696 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000001AF0DF27940.
+[2026-06-23T10:32:20.084 error Netsdk:91182 11372:21424 TPIOCPMultiplexer.cpp:161]iocp disconnected by remote host or something:GetLastError:0
+[2026-06-23T10:32:20.084 error Netsdk:91182 11372:21424 TPTCPClient.cpp:326]Disconnect, ip:192.168.27.57, port is 37777
+[2026-06-23T10:32:20.121 error Netsdk:91182 11372:1696 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.57
+[2026-06-23T10:32:20.121 info Netsdk:91182 11372:1696 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T10:41:59.472
+[2026-06-23T10:41:59.472 info Netsdk:91182 25252:8020 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T10:41:59.477 info Netsdk:91182 25252:8020 AVNetSDKMgr.cpp:551]avnetsdk module handle: 000002A92CE70000
+
+[2026-06-23T10:41:59.477 info Netsdk:91182 25252:8020 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T10:42:15.353 info Netsdk:91182 25252:8020 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000002A9269CB2D0, pstOutParam:000002A925856E20.
+[2026-06-23T10:42:15.353 info Netsdk:91182 25252:8020 netsdk.cpp:1025]IP:192.168.27.57, port:37777, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:42:15.355 info Netsdk:91182 25252:8020 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:42:15.364 info Netsdk:91182 25252:8020 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:42:15.364 info Netsdk:91182 25252:8020 TPTCPClient.cpp:553]Connect Client Port : 59199
+[2026-06-23T10:42:15.415 error Netsdk:91182 25252:17912 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:42:15.416 info Netsdk:91182 25252:8020 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:000002A9298E8950.
+[2026-06-23T10:42:16.447 info Netsdk:91182 25252:8020 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:000002A9298E8950. nChannelID:0. rType:0
+[2026-06-23T10:42:16.454 error Netsdk:91182 25252:17912 JsonParser.cpp:7528]result : false, error code : 0x10030000
+[2026-06-23T10:42:16.465 error Netsdk:91182 25252:8020 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:42:16.465 info Netsdk:91182 25252:8020 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:42:16.693 info Netsdk:91182 25252:8020 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:42:16.693 info Netsdk:91182 25252:8020 TPTCPClient.cpp:553]Connect Client Port : 59200
+[2026-06-23T10:42:16.693 info Netsdk:91182 25252:8020 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:42:16.693 info Netsdk:91182 25252:8020 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:42:16.696 info Netsdk:91182 25252:8020 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:673179792
+[2026-06-23T10:42:16.697 info Netsdk:91182 25252:8020 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=673179792, bTrue=1.]
+[2026-06-23T10:42:16.708 info Netsdk:91182 25252:8020 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:42:16.834 error Netsdk:91182 25252:17912 RealPlayAndPlayBackUtil.cpp:437]nKeyIDLen or nKeyLen is 0
+[2026-06-23T10:42:17.730 info Netsdk:91182 25252:8020 netsdk.cpp:11029]Enter CLIENT_RealLoadPictureEx. lLoginID:000002A9298E8950, nChannelID:0, dwAlarmType:1, bNeedPicFile:1, cbAnalyzerData:000002A923CD0FC0, dwUser:0000000000000000, Reserved:0000000000000000.
+[2026-06-23T10:42:17.731 info Netsdk:91182 25252:8020 IntelligentDevice.cpp:2139]bJsonEncrypt : 0, nPictureEncryptNotify : 0, RealLoadPictureEncryptEnable : 0
+[2026-06-23T10:42:17.732 info Netsdk:91182 25252:8020 Utils.cpp:5157]mutil NIC client
+[2026-06-23T10:42:17.745 error Netsdk:91182 25252:8020 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:42:17.745 info Netsdk:91182 25252:8020 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 37777
+[2026-06-23T10:42:17.750 info Netsdk:91182 25252:8020 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:42:17.750 info Netsdk:91182 25252:8020 TPTCPClient.cpp:553]Connect Client Port : 59201
+[2026-06-23T10:42:17.750 info Netsdk:91182 25252:8020 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:42:17.750 info Netsdk:91182 25252:8020 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:42:17.759 info Netsdk:91182 25252:8020 netsdk.cpp:11048]Leave CLIENT_RealLoadPictureEx. ret:673441440.
+[2026-06-23T10:44:53.612 info Netsdk:91182 25252:8020 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:000002A9298E8950.
+[2026-06-23T10:44:53.617 error Netsdk:91182 25252:6268 TPIOCPMultiplexer.cpp:161]iocp disconnected by remote host or something:GetLastError:997
+[2026-06-23T10:44:53.617 error Netsdk:91182 25252:6268 TPTCPClient.cpp:326]Disconnect, ip:192.168.27.57, port is 37777
+[2026-06-23T10:44:53.666 error Netsdk:91182 25252:8020 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.57
+[2026-06-23T10:44:53.666 info Netsdk:91182 25252:8020 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T10:47:34.601
+[2026-06-23T10:47:34.601 info Netsdk:91182 25760:25468 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T10:47:34.605 info Netsdk:91182 25760:25468 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000029489960000
+
+[2026-06-23T10:47:34.605 info Netsdk:91182 25760:25468 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T10:47:36.978 info Netsdk:91182 25760:25468 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000002948344F090, pstOutParam:0000029482306D30.
+[2026-06-23T10:47:36.978 info Netsdk:91182 25760:25468 netsdk.cpp:1025]IP:192.168.27.105, port:84, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T10:47:36.978 info Netsdk:91182 25760:25468 devprob.cpp:3815]login with localIP:
+[2026-06-23T10:47:36.993 info Netsdk:91182 25760:25468 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:47:36.993 info Netsdk:91182 25760:25468 TPTCPClient.cpp:553]Connect Client Port : 61875
+[2026-06-23T10:47:37.727 error Netsdk:91182 25760:23132 JsonParser.cpp:7528]result : false, error code : 0x10070002
+[2026-06-23T10:47:37.727 info Netsdk:91182 25760:25468 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:00000294863D8950.
+[2026-06-23T10:47:44.494 info Netsdk:91182 25760:25468 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:00000294863D8950. nChannelID:31. rType:0
+[2026-06-23T10:47:45.146 error Netsdk:91182 25760:25468 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T10:47:45.147 info Netsdk:91182 25760:25468 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 84
+[2026-06-23T10:47:45.269 info Netsdk:91182 25760:25468 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T10:47:45.269 info Netsdk:91182 25760:25468 TPTCPClient.cpp:553]Connect Client Port : 58556
+[2026-06-23T10:47:45.269 info Netsdk:91182 25760:25468 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:47:45.269 info Netsdk:91182 25760:25468 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T10:47:45.277 info Netsdk:91182 25760:25468 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:-2065730656
+[2026-06-23T10:47:45.277 info Netsdk:91182 25760:25468 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=-2065730656, bTrue=1.]
+[2026-06-23T10:47:45.281 info Netsdk:91182 25760:25468 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T10:48:03.898 info Netsdk:91182 25760:25468 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:00000294863D8950.
+[2026-06-23T10:48:03.946 error Netsdk:91182 25760:25468 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
+[2026-06-23T10:48:03.946 info Netsdk:91182 25760:25468 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
