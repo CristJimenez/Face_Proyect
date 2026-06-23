@@ -808,3 +808,76 @@ Begin Time:2026-06-23T10:47:34.601
 [2026-06-23T10:48:03.898 info Netsdk:91182 25760:25468 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:00000294863D8950.
 [2026-06-23T10:48:03.946 error Netsdk:91182 25760:25468 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.105
 [2026-06-23T10:48:03.946 info Netsdk:91182 25760:25468 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
+Begin Time:2026-06-23T11:54:11.459
+[2026-06-23T11:54:11.459 info Netsdk:91182 5772:11284 AVNetSDKMgr.cpp:506]Load avnetsdk library dynamically
+[2026-06-23T11:54:11.462 info Netsdk:91182 5772:11284 AVNetSDKMgr.cpp:551]avnetsdk module handle: 0000022774BE0000
+
+[2026-06-23T11:54:11.462 info Netsdk:91182 5772:11284 AVNetSDKMgr.cpp:826]Load configsdk dynamically
+[2026-06-23T11:54:20.932 info Netsdk:91182 5772:11284 netsdk.cpp:1007]Enter CLIENT_LoginWithHighLevelSecurity. pstInParam:000002276E720390, pstOutParam:000002276D53AE20.
+[2026-06-23T11:54:20.932 info Netsdk:91182 5772:11284 netsdk.cpp:1025]IP:192.168.27.103, port:83, SpeCap:0, CapParam:0000000000000000, TLSCap:0
+[2026-06-23T11:54:20.932 info Netsdk:91182 5772:11284 devprob.cpp:3815]login with localIP:
+[2026-06-23T11:54:20.949 info Netsdk:91182 5772:11284 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T11:54:20.949 info Netsdk:91182 5772:11284 TPTCPClient.cpp:553]Connect Client Port : 63553
+[2026-06-23T11:54:21.176 info Netsdk:91182 5772:11284 netsdk.cpp:1089]Leave CLIENT_LoginWithHighLevelSecurity. error:0, login ID:00000227715559F0.
+[2026-06-23T11:54:28.319 info Netsdk:91182 5772:11284 netsdk.cpp:1336]Enter CLIENT_RealPlayEx. lLoginID:00000227715559F0. nChannelID:30. rType:0
+[2026-06-23T11:54:28.813 error Netsdk:91182 5772:11284 Generation2ProtocolSecureTransmit.cpp:661]Not find
+[2026-06-23T11:54:28.814 info Netsdk:91182 5772:11284 DevConfigEx.cpp:14404]IN SetupSession PORT=0 and PORT: 83
+[2026-06-23T11:54:28.947 info Netsdk:91182 5772:11284 TPTCPClient.cpp:552]Connect Client Ip : 192.168.110.196 
+[2026-06-23T11:54:28.947 info Netsdk:91182 5772:11284 TPTCPClient.cpp:553]Connect Client Port : 63554
+[2026-06-23T11:54:28.947 info Netsdk:91182 5772:11284 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:54:28.947 info Netsdk:91182 5772:11284 TcpSocket.cpp:2438]IsStandardTls bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:54:28.969 info Netsdk:91182 5772:11284 netsdk.cpp:1431]Leave CLIENT_RealPlayEx. ret:1901507552
+[2026-06-23T11:54:28.970 info Netsdk:91182 5772:11284 netsdk.cpp:33454]Enter CLIENT_RenderPrivateData. [lPlayHandle=1901507552, bTrue=1.]
+[2026-06-23T11:54:29.077 info Netsdk:91182 5772:11284 netsdk.cpp:33468]Leave CLIENT_RenderPrivateData. ret:1
+[2026-06-23T11:55:29.501 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T11:55:33.127 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:55:34.128 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:56:34.051 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T11:56:37.554 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:56:38.555 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:57:38.122 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T11:57:40.169 error Netsdk:91182 5772:11976 TPIOCPMultiplexer.cpp:161]iocp disconnected by remote host or something:GetLastError:997
+[2026-06-23T11:57:41.625 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:57:42.627 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:58:42.181 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T11:58:45.684 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:58:46.686 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:59:46.247 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T11:59:48.303 error Netsdk:91182 5772:11976 TPIOCPMultiplexer.cpp:161]iocp disconnected by remote host or something:GetLastError:997
+[2026-06-23T11:59:49.750 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T11:59:50.751 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:21:31.416 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:21:31.416 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:21:31.469 info Netsdk:91182 5772:18020 Manager.cpp:1565]00000227715559F0 Disconnect call back,192.168.27.103:83
+[2026-06-23T13:21:35.928 info Netsdk:91182 5772:18020 Manager.cpp:1570]00000227715559F0 Reconnect call back,192.168.27.103:83
+[2026-06-23T13:21:39.932 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:21:40.933 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:22:38.784 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:22:42.334 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:22:43.364 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:23:42.736 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:23:46.300 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:23:47.317 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:24:46.779 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:24:50.362 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:24:51.389 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:25:51.158 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:25:54.719 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:25:55.734 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:26:55.552 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:26:59.136 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:27:00.150 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:27:59.839 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:28:03.394 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:28:04.420 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:29:04.107 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:29:07.699 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:29:08.711 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:30:08.496 error Netsdk:91182 5772:19688 TcpSocket.cpp:899]Heartbeat failed, second:60
+[2026-06-23T13:30:11.070 error Netsdk:91182 5772:15112 TPIOCPMultiplexer.cpp:119]receive data result, GetQueuedCompletionStatus error:1236
+[2026-06-23T13:30:11.070 error Netsdk:91182 5772:15112 TPTCPClient.cpp:298]Device is not online
+[2026-06-23T13:30:12.096 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:30:13.098 info Netsdk:91182 5772:19688 TcpSocket.cpp:2423]bSetSSL:0, nPolicy:0, nTlsMode:0
+[2026-06-23T13:30:20.626 info Netsdk:91182 5772:11284 netsdk.cpp:1110]Enter CLIENT_Logout. lLoginID:00000227715559F0.
+[2026-06-23T13:30:20.676 error Netsdk:91182 5772:11284 TPTCPClient.cpp:766]Device is not online, ip:192.168.27.103
+[2026-06-23T13:30:20.677 info Netsdk:91182 5772:11284 netsdk.cpp:1145]Leave CLIENT_Logout. ret:1
