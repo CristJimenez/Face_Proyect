@@ -1,0 +1,45 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno
+.env
+
+# Archivos de configuración local
+config.ini
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Base de datos SQLite
+*.db
+*.sqlite3
+
+# Archivos temporales
+temp/
+tmp/
+
+# Imágenes capturadas
+capturas/
+rostros/
+
+# Compilados
+build/
+dist/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
